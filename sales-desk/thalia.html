@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>สั่งของ Thalia</title>
+  <meta name="description" content="หน้าสั่งงานบ้านจิ๋วของร้าน Thalia สั่งทางไลน์ @056vdskn ร้านยืนยันราคาและคิวในแชท">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Charm:wght@700&family=Sarabun:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --paper: #f4ece2;
+      --card: #fffaf5;
+      --ink: #2c211c;
+      --muted: #6f5d55;
+      --line: #d9cbbd;
+      --pink: #e7a3b3;
+      --blue: #8ec4d2;
+      --red: #d2645c;
+      --line-green: #06c755;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at top left, rgba(231, 163, 179, 0.35), transparent 28rem),
+        radial-gradient(circle at top right, rgba(142, 196, 210, 0.4), transparent 26rem),
+        var(--paper);
+      font-family: "Sarabun", "Noto Sans Thai", sans-serif;
+      line-height: 1.55;
+    }
+
+    a { color: inherit; }
+
+    .wrap {
+      width: min(1080px, calc(100% - 2rem));
+      margin: 0 auto;
+    }
+
+    header {
+      padding: 3rem 0 1rem;
+    }
+
+    .eyebrow {
+      margin: 0.35rem 0 0;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--muted);
+    }
+
+    h1 {
+      margin: 0;
+      font-family: "Charm", "Sarabun", serif;
+      font-size: clamp(2.5rem, 6vw, 4rem);
+      font-weight: 700;
+      line-height: 1.2;
+    }
+
+    .lede {
+      max-width: 38rem;
+      margin: 0.8rem 0 0;
+      font-size: 1.08rem;
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      align-items: center;
+      margin-top: 1.25rem;
+    }
+
+    .line-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0.72rem 1.05rem;
+      border-radius: 999px;
+      background: var(--line-green);
+      color: #073018;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .line-link:hover { filter: brightness(1.05); }
+
+    .stamp {
+      padding: 0.45rem 0.75rem;
+      border: 1.5px dashed var(--red);
+      border-radius: 999px;
+      color: var(--red);
+      font-size: 0.92rem;
+      font-weight: 700;
+    }
+
+    main { padding-bottom: 3rem; }
+
+    section { margin-top: 2.2rem; }
+
+    section h2 {
+      margin: 0 0 0.85rem;
+      font-size: 1.35rem;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 320px));
+      gap: 1rem;
+    }
+
+    article {
+      display: flex;
+      flex-direction: column;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 1.25rem;
+      overflow: hidden;
+      box-shadow: 0 10px 30px rgba(80, 48, 32, 0.06);
+    }
+
+    .photo {
+      aspect-ratio: 3 / 4;
+      background: #efe4d6;
+    }
+
+    .photo img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 42%;
+    }
+
+    .photo.full img {
+      object-fit: contain;
+      object-position: center;
+    }
+
+    .body {
+      display: flex;
+      flex-direction: column;
+      gap: 0.45rem;
+      padding: 1rem 1rem 1.1rem;
+      flex: 1;
+    }
+
+    .tag {
+      align-self: flex-start;
+      margin: 0;
+      padding: 0.12rem 0.5rem;
+      border-radius: 999px;
+      background: #f6e4ea;
+      color: #8a3d52;
+      font-size: 0.82rem;
+      font-weight: 700;
+    }
+
+    article h3 {
+      margin: 0;
+      font-size: 1.18rem;
+      line-height: 1.35;
+    }
+
+    article p { margin: 0; color: var(--muted); }
+
+    article .line-link {
+      margin-top: auto;
+      align-self: flex-start;
+      padding: 0.5rem 0.85rem;
+      font-size: 0.95rem;
+    }
+
+    footer {
+      padding: 0 0 2.5rem;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+  </style>
+</head>
+<body>
+  <header class="wrap">
+    <h1>สั่งงานบ้านจิ๋ว</h1>
+    <p class="eyebrow">Thalia · thaliaradiant.p</p>
+    <p class="lede">เลือกชิ้นจากรูปในโพสต์ของร้าน แล้วทักไลน์เพื่อสั่ง ร้านยืนยันราคาและคิวในแชท</p>
+    <div class="actions">
+      <a class="line-link" href="https://line.me/R/ti/p/@056vdskn">ทักไลน์ @056vdskn</a>
+      <span class="stamp">หน้านี้ไม่มีราคา</span>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section aria-labelledby="houses">
+      <h2 id="houses">บ้านแขวนกุญแจ</h2>
+      <div class="grid">
+        <article>
+          <div class="photo">
+            <img src="images/key-house-christmas-blue.jpg" width="640" height="1136" alt="บ้านแขวนกุญแจสีฟ้า หลังคาแดง ธีมคริสต์มาส ติดผนัง มีตะขอห้อยกุญแจและพวงกุญแจกรอบรูป">
+          </div>
+          <div class="body">
+            <p class="tag">บ้านแขวนกุญแจ</p>
+            <h3>ธีมคริสต์มาส สีฟ้า</h3>
+            <p>บ้านจิ๋วติดผนัง มีตะขอห้อยกุญแจ ตกแต่งต้นคริสต์มาสและลูกกวาด</p>
+            <a class="line-link" href="https://line.me/R/ti/p/@056vdskn">สั่งชิ้นนี้ทางไลน์</a>
+          </div>
+        </article>
+        <article>
+          <div class="photo">
+            <img src="images/key-house-christmas-brown.jpg" width="640" height="1136" alt="บ้านแขวนกุญแจสีน้ำตาล หลังคาแดง ธีมคริสต์มาส ติดผนัง มีตะขอห้อยกุญแจ">
+          </div>
+          <div class="body">
+            <p class="tag">บ้านแขวนกุญแจ</p>
+            <h3>ธีมคริสต์มาส สีน้ำตาล</h3>
+            <p>บ้านจิ๋วติดผนังอีกสีจากโพสต์บ้านในวันคริสต์มาส มีตะขอห้อยกุญแจ</p>
+            <a class="line-link" href="https://line.me/R/ti/p/@056vdskn">สั่งชิ้นนี้ทางไลน์</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section aria-labelledby="charms">
+      <h2 id="charms">พวงกุญแจ</h2>
+      <div class="grid">
+        <article>
+          <div class="photo full">
+            <img src="images/polaroid-keychain.jpg" width="640" height="1136" alt="พวงกุญแจกรอบรูปโพลารอยด์หลายสี แขวนบนผนังและต้นคริสต์มาส">
+          </div>
+          <div class="body">
+            <p class="tag">พวงกุญแจ</p>
+            <h3>พวงกุญแจโพลารอยด์</h3>
+            <p>กรอบรูปจิ๋วแบบโพลารอยด์ มีหลายสีในโพสต์ของร้าน</p>
+            <a class="line-link" href="https://line.me/R/ti/p/@056vdskn">สั่งชิ้นนี้ทางไลน์</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section aria-labelledby="boxes">
+      <h2 id="boxes">กล่องใส่รูป</h2>
+      <div class="grid">
+        <article>
+          <div class="photo full">
+            <img src="images/mini-photo-booth-v2.jpg" width="640" height="1136" alt="ตู้โฟโต้บูทมินิหลายสี มีม่านและช่องติดรูป">
+          </div>
+          <div class="body">
+            <p class="tag">กล่องใส่รูป</p>
+            <h3>ตู้โฟโต้บูทมินิ V.2</h3>
+            <p>ตู้จิ๋วแตะสแกนเพลงได้ รูปและของแต่งจิ๋วต้องทำเอง</p>
+            <a class="line-link" href="https://line.me/R/ti/p/@056vdskn">สั่งชิ้นนี้ทางไลน์</a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    รูปจากโพสต์สาธารณะของ @thaliaradiant.p เก็บไว้ในโปรเจกต์นี้ และใช้เฉพาะหน้าสั่งของร้าน
+  </footer>
+</body>
+</html>

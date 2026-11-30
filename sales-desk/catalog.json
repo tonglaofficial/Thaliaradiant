@@ -1,0 +1,62 @@
+{
+  "shop": "Thalia",
+  "instagram": "thaliaradiant.p",
+  "line": "@056vdskn",
+  "orderPage": "thalia.html",
+  "pricePolicy": "หน้าสั่งของลูกค้าไม่แสดงราคา ร้านยืนยันราคาและคิวในแชทไลน์",
+  "imageUse": "ไฟล์รูปเก็บในโปรเจกต์ และเรนเดอร์เฉพาะ sales-desk/thalia.html",
+  "products": [
+    {
+      "id": "key-house-christmas-blue",
+      "category": "บ้านแขวนกุญแจ",
+      "name": "บ้านแขวนกุญแจ ธีมคริสต์มาส สีฟ้า",
+      "image": "images/key-house-christmas-blue.jpg",
+      "instagramPost": "https://www.instagram.com/p/DgRg8gWkjzT/",
+      "caption": "คริสต์มาส🏠🎄 . . . . . . 💘",
+      "priceVerifiedFromCaption": false,
+      "price": null,
+      "priceNote": "แคปชันไม่ได้ระบุราคา"
+    },
+    {
+      "id": "key-house-christmas-brown",
+      "category": "บ้านแขวนกุญแจ",
+      "name": "บ้านแขวนกุญแจ ธีมคริสต์มาส สีน้ำตาล",
+      "image": "images/key-house-christmas-brown.jpg",
+      "instagramPost": "https://www.instagram.com/p/DgAFwZTEuFX/",
+      "caption": "บ้านในวันคริสต์มาส🏠🎄",
+      "priceVerifiedFromCaption": false,
+      "price": null,
+      "priceNote": "แคปชันไม่ได้ระบุราคา"
+    },
+    {
+      "id": "polaroid-keychain",
+      "category": "พวงกุญแจ",
+      "name": "พวงกุญแจโพลารอยด์",
+      "image": "images/polaroid-keychain.jpg",
+      "instagramPost": "https://www.instagram.com/p/DgC9zqHkkyh/",
+      "caption": "พวงกุญแจโพราลอย💘🤏 100-149.-/ชิ้น",
+      "priceVerifiedFromCaption": true,
+      "price": {
+        "minBaht": 100,
+        "maxBaht": 149,
+        "unit": "ชิ้น"
+      },
+      "priceNote": "ช่วงราคาต่อชิ้นจากแคปชัน"
+    },
+    {
+      "id": "mini-photo-booth-v2",
+      "category": "กล่องใส่รูป",
+      "name": "ตู้โฟโต้บูทมินิ V.2",
+      "image": "images/mini-photo-booth-v2.jpg",
+      "instagramPost": "https://www.instagram.com/p/DclY1J3CPJH/",
+      "caption": "Mini Photo Booth Box V.2 ตู้โฟโต้บูทมินิ พร้อมแตะสแกนเพลงได้ SET : 199.- ค่าส่ง40.- รูปและอุปกรณ์ตกแต่งจิ๋วๆต้อง Diy เอง",
+      "priceVerifiedFromCaption": true,
+      "price": {
+        "setBaht": 199,
+        "shippingBaht": 40
+      },
+      "priceNote": "ราคาชุดและค่าส่งจากแคปชัน รูปกับของแต่งจิ๋วไม่รวมในชุด",
+      "customerNote": "รูปและของแต่งจิ๋วต้องทำเอง"
+    }
+  ]
+}
