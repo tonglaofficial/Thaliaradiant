@@ -1,0 +1,101 @@
+{
+  "week": "2026-11-30",
+  "title": "แบบสินค้าประจำสัปดาห์ 2026-11-30",
+  "issue": "TON-13",
+  "channel": "linear",
+  "lineMessageSent": false,
+  "catalogChanged": false,
+  "newPrice": null,
+  "bestsellersRanked": false,
+  "untouched": ["thalia.html", "index.html", "marketing/ig-catalog.json"],
+  "sales": {
+    "key": "thalia-sales-v1",
+    "where": "browser",
+    "readableFromFile": false,
+    "reason": "ไม่มีไฟล์ชื่อ thalia-sales-v1 ในโปรเจกต์ สมุดบนสาขาสมุดขายเก็บในเบราว์เซอร์ด้วยคีย์ thalia.sales.bills.v1 และยังไม่ถูกนำมารวมที่สาขานี้"
+  },
+  "nextIssue": {
+    "title": "แบบสินค้าประจำสัปดาห์ 2026-12-07",
+    "opened": false,
+    "reason": "รอบนี้ไม่มี LINEAR_API_KEY จึงยังไม่เปิดใบถัดไป"
+  },
+  "choices": [
+    {
+      "id": "christmas-house",
+      "forOwner": "แยกบ้านคริสต์มาสออกจาก My Home mini",
+      "applied": false,
+      "doNot": ["ไม่ยุบเป็นสินค้าเดียว", "ไม่แก้แคตตาล็อก"],
+      "customerVisibleParts": ["หลังคาหิมะ", "ต้นคริสต์มาส", "ของขวัญ"],
+      "otherSet": "บ้านแขวนกุญแจปกติ",
+      "plaqueOnChristmasPhoto": "My Home",
+      "plainHouseCaptionFound": false,
+      "sources": [
+        {
+          "kind": "shop-post",
+          "profile": "https://www.threads.com/@thaliaradiant.p",
+          "url": "https://www.instagram.com/p/DgRg8gWkjzT/",
+          "readOn": "2026-11-30",
+          "postedLabel": "2 วันก่อนวันที่อ่าน",
+          "caption": "คริสต์มาส🏠🎄 . . . . . . 💘"
+        },
+        {
+          "kind": "shop-post",
+          "profile": "https://www.threads.com/@thaliaradiant.p",
+          "url": "https://www.instagram.com/p/DgAFwZTEuFX/",
+          "readOn": "2026-11-30",
+          "postedLabel": "11/21/26",
+          "caption": "บ้านในวันคริสต์มาส🏠🎄"
+        }
+      ]
+    },
+    {
+      "id": "polaroid-frame",
+      "forOwner": "คงกรอบโพลารอยด์พิมพ์สามมิติ",
+      "applied": false,
+      "doNot": ["ไม่เปลี่ยนรูปทรงไปเป็นแผ่นแบน", "ไม่ใส่ราคาใหม่"],
+      "customerVisibleParts": ["กรอบพิมพ์", "แผ่นกันรอย", "จุดแตะสแกน"],
+      "shopCaption": {
+        "url": "https://www.instagram.com/p/DgC9zqHkkyh/",
+        "readOn": "2026-11-30",
+        "postedLabel": "11/22/26",
+        "caption": "พวงกุญแจโพราลอย💘🤏 100-149.-/ชิ้น",
+        "existingPriceBaht": { "min": 100, "max": 149, "unit": "ชิ้น" }
+      },
+      "marketRead": {
+        "readOn": "2026-11-30",
+        "url": "https://www.priceza.com/s/%E0%B8%A3%E0%B8%B2%E0%B8%84%E0%B8%B2/%E0%B8%81%E0%B8%A3%E0%B8%AD%E0%B8%9A%E0%B8%A3%E0%B8%B9%E0%B8%9B%E0%B9%82%E0%B8%9E%E0%B8%A5%E0%B8%B2%E0%B8%A3%E0%B8%AD%E0%B8%A2%E0%B8%94%E0%B9%8C",
+        "pageLabel": "Priceza รวมกรอบรูปโพลารอยด์ของเดือนพฤศจิกายน 2569",
+        "observations": [
+          {
+            "shop": "Supitcha Shop",
+            "piece": "รูปพิมพ์โพลารอยด์ขนาด 2x3 นิ้ว",
+            "priceBaht": 20,
+            "differentFrom": "กรอบเส้นพลาสติกที่มีแผ่นกันรอยและจุดแตะสแกน"
+          },
+          {
+            "shop": null,
+            "listingId": "43063653226",
+            "piece": "กรอบใสตั้งโต๊ะสำหรับรูปโพลารอยด์",
+            "priceBaht": 39,
+            "differentFrom": "กรอบเส้นพลาสติกที่มีแผ่นกันรอยและจุดแตะสแกน"
+          },
+          {
+            "shop": null,
+            "listingId": "51113606636",
+            "piece": "กรอบอะคริลิคตั้งโต๊ะขนาด 3 นิ้ว",
+            "priceBaht": 25,
+            "differentFrom": "กรอบเส้นพลาสติกที่มีแผ่นกันรอยและจุดแตะสแกน"
+          }
+        ]
+      }
+    },
+    {
+      "id": "no-bestseller-design",
+      "forOwner": "ยังไม่ทำแบบที่อ้างว่าขายดี",
+      "applied": false,
+      "doNot": ["ไม่จัดอันดับสินค้าขายดี", "ไม่เปิดแบบใหม่จากไอเดียที่ยังไม่มียอด"],
+      "until": "มีบิลจริงมากกว่าหนึ่งเดือน",
+      "rankedProducts": []
+    }
+  ]
+}
