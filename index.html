@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>สมุดขายวันนี้ · Thalia</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="book">
+    <header class="mast">
+      <p class="brand">Thalia</p>
+      <p class="page-name">หน้าวันนี้</p>
+      <h1>สมุดขาย</h1>
+      <p class="mast-sub">งานบ้านจิ๋ว · ยืนยันราคาในไลน์ <span class="line-id">@056vdskn</span></p>
+      <p class="today-line" id="today-line"></p>
+    </header>
+
+    <main id="page-today">
+      <section class="sheet" id="entry" aria-labelledby="entry-title">
+        <h2 id="entry-title">บันทึกบิล</h2>
+        <form id="bill-form" autocomplete="off" novalidate>
+          <fieldset>
+            <legend>ประเภทชิ้นงาน</legend>
+            <div class="choices">
+              <label class="choice">
+                <input type="radio" name="type" value="บ้านแขวนกุญแจ" checked>
+                <span>บ้านแขวนกุญแจ</span>
+              </label>
+              <label class="choice">
+                <input type="radio" name="type" value="กล่องใส่รูป">
+                <span>กล่องใส่รูป</span>
+              </label>
+              <label class="choice">
+                <input type="radio" name="type" value="พวงกุญแจบ้านจิ๋ว">
+                <span>พวงกุญแจบ้านจิ๋ว</span>
+              </label>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>สีตัวบ้าน</legend>
+            <div class="choices" role="presentation">
+              <label class="choice">
+                <input type="radio" name="color" value="ชมพู" checked>
+                <span><i class="dot dot-pink" aria-hidden="true"></i>ชมพู</span>
+              </label>
+              <label class="choice">
+                <input type="radio" name="color" value="ฟ้า">
+                <span><i class="dot dot-blue" aria-hidden="true"></i>ฟ้า</span>
+              </label>
+              <label class="choice">
+                <input type="radio" name="color" value="แดง">
+                <span><i class="dot dot-red" aria-hidden="true"></i>แดง</span>
+              </label>
+              <label class="choice">
+                <input type="radio" name="color" value="ครีม">
+                <span><i class="dot dot-cream" aria-hidden="true"></i>ครีม</span>
+              </label>
+            </div>
+          </fieldset>
+
+          <div class="fields">
+            <label class="field">
+              <span>จำนวน</span>
+              <input name="qty" type="number" inputmode="numeric" min="1" max="999" step="1" value="1" required>
+            </label>
+            <label class="field">
+              <span>ราคาต่อชิ้น (บาท)</span>
+              <input name="price" type="text" inputmode="decimal" placeholder="เว้นว่าง = รอราคา" enterkeyhint="done">
+            </label>
+            <label class="field">
+              <span>วันที่</span>
+              <input name="date" type="date" required>
+            </label>
+            <button class="primary" type="submit">บันทึกบิล</button>
+          </div>
+          <p id="form-error" class="form-error" role="alert" hidden></p>
+          <p id="form-status" class="form-status" role="status"></p>
+        </form>
+      </section>
+
+      <!-- สรุปเดือนในหน้าวันนี้: ตารางประเภทชิ้นงาน × สีตัวบ้าน -->
+      <section class="sheet" id="month-summary" aria-labelledby="month-summary-title">
+        <div class="section-head">
+          <h2 id="month-summary-title">สรุปเดือนนี้</h2>
+          <p id="month-name" class="month-name"></p>
+          <p id="month-totals" class="month-totals"></p>
+        </div>
+        <p class="scroll-hint">เลื่อนตารางไปทางขวาเพื่อดูครบทุกสี</p>
+        <div class="matrix-wrap">
+          <table id="month-matrix">
+            <thead>
+              <tr>
+                <th scope="col">ประเภท</th>
+                <th scope="col" class="col-pink">ชมพู</th>
+                <th scope="col" class="col-blue">ฟ้า</th>
+                <th scope="col" class="col-red">แดง</th>
+                <th scope="col" class="col-cream">ครีม</th>
+                <th scope="col">รวม</th>
+              </tr>
+            </thead>
+            <tbody id="month-matrix-body"></tbody>
+          </table>
+        </div>
+        <p class="summary-note">แต่ละช่องบอกจำนวนชิ้นและยอดเงินของเดือนนี้ บิลที่ยังไม่มีราคาจะแสดงจำนวนและสถานะรอราคา โดยยังไม่ถูกนับเป็นเงิน</p>
+        <div id="cell-detail" hidden></div>
+      </section>
+
+      <section class="sheet" id="today-bills" aria-labelledby="today-title">
+        <h2 id="today-title">บิลวันนี้</h2>
+        <div id="today-list"></div>
+      </section>
+    </main>
+
+    <footer class="colophon">
+      <p id="storage-warning" class="form-error" hidden>บันทึกในเครื่องนี้ไม่สำเร็จ ยอดจะอยู่แค่ระหว่างที่เปิดหน้านี้</p>
+      <p>ยอดในสมุดนี้เก็บบนเบราว์เซอร์เครื่องนี้</p>
+    </footer>
+  </div>
+  <noscript>สมุดขายต้องใช้จาวาสคริปต์เพื่อรวมยอดเดือนนี้</noscript>
+  <script src="ledger.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
