@@ -1,0 +1,154 @@
+{
+  "shop": "Thalia",
+  "rule": "บันทึกชื่อร้าน ราคาที่ร้านนั้นเขียนเอง วันที่ที่หน้าแสดง และลิงก์ ราคาที่คนอื่นเล่าหรือที่หน้าเปรียบเทียบคำนวณเองไม่ใส่เป็นราคาของร้าน",
+  "rounds": [
+    {
+      "observedOn": "2026-11-30",
+      "scheduledSend": "2026-12-07",
+      "sales": {
+        "ledger": "สมุดขายในสาขา cursor/sales-by-color-type-6a5f เก็บบิลเฉพาะในเบราว์เซอร์ คีย์ thalia.sales.bills.v1",
+        "billsInRepository": 0,
+        "nameField": false,
+        "excludedNameContains": ["ทดสอบ", "ทดลอง"],
+        "excludedCount": 0,
+        "unitTestRowsUsedAsSales": false,
+        "realMonths": 0,
+        "trend": "ยังสรุปแนวโน้มยอดร้านไม่ได้"
+      },
+      "catalogChanged": false,
+      "mockupRequested": false,
+      "ownPublicPosts": [
+        {
+          "shop": "Thalia",
+          "handle": "thaliaradiant.p",
+          "item": "พวงกุญแจโพลารอยด์",
+          "priceWrittenByShop": "100-149.-/ชิ้น",
+          "dateShown": "11/22/26",
+          "link": "https://www.threads.net/@thaliaradiant.p",
+          "caption": "พวงกุญแจโพราลอย💘🤏🏻 100-149.-/ชิ้น"
+        },
+        {
+          "shop": "Thalia",
+          "handle": "thaliaradiant.p",
+          "item": "ตู้โฟโต้บูทมินิ V.2",
+          "priceWrittenByShop": "SET : 199.- และค่าส่ง 40.-",
+          "dateShown": "08/28/26",
+          "link": "https://www.threads.net/@thaliaradiant.p/post/DclY1J3CPJH",
+          "caption": "SET : 199.- 📍 ค่าส่ง40.- รูปและอุปกรณ์ตกแต่งจิ๋วๆต้อง Diy เองน้า",
+          "shopAlsoWrote": "รุ่นนี้ออกแบบให้ mini กว่าเดิมเล็กน้อยแต่ราคาน่ารักกว่า"
+        },
+        {
+          "shop": "Thalia",
+          "handle": "thaliaradiant.p",
+          "item": "บ้านแขวนกุญแจ ธีมคริสต์มาส",
+          "priceWrittenByShop": null,
+          "dateShown": "11/21/26",
+          "link": "https://www.threads.net/@thaliaradiant.p",
+          "caption": "บ้านในวันคริสต์มาส🏠🎄"
+        },
+        {
+          "shop": "Thalia",
+          "handle": "thaliaradiant.p",
+          "item": "บ้านแขวนกุญแจ ธีมคริสต์มาส",
+          "priceWrittenByShop": null,
+          "dateShown": "2d ตามที่หน้าโชว์เมื่อ 2026-11-30",
+          "link": "https://www.threads.net/@thaliaradiant.p",
+          "caption": "คริสต์มาส🏠🎄 . . . . . . 💘"
+        }
+      ],
+      "publicPrices": [
+        {
+          "shop": "M ปั้นดิน handmade",
+          "item": "มาการอนจิ๋ว เค้กสีรุ้ง และเป็ดเหลือง งานดินปั้น ไม่ใช่บ้านจิ๋ว",
+          "priceWrittenByShop": "49บาท",
+          "dateShown": null,
+          "dateNote": "โพสต์บนโปรไฟล์ไม่มีวันที่ปฏิทิน อ่านเมื่อ 2026-11-30",
+          "link": "https://www.lemon8-app.com/@beitso32?region=th",
+          "quote": "มาการอนจิ๋ว 49บาท"
+        },
+        {
+          "shop": "M ปั้นดิน handmade",
+          "item": "พวงกุญแจดินปั้น เคลือบเรซิ่น ไม่ใช่บ้านจิ๋ว",
+          "priceWrittenByShop": "79 บาท",
+          "dateShown": null,
+          "dateNote": "โพสต์บนโปรไฟล์ไม่มีวันที่ปฏิทิน อ่านเมื่อ 2026-11-30",
+          "link": "https://www.lemon8-app.com/@beitso32?region=th",
+          "quote": "พวงกุญแจดินปั้น 79 บาท เท่านั้น"
+        },
+        {
+          "shop": "NongLayray",
+          "item": "พวงกุญแจจิ๋วทั้งตัวที่ผู้โพสต์บอกว่าทำเอง ขนาดที่ผู้โพสต์บอกประมาณสามเซ็นติเมตร",
+          "priceWrittenByShop": "ชิ้น59",
+          "dateShown": "5/8 แก้ไขแล้ว",
+          "dateNote": "หน้าแสดงเฉพาะป้าย 5/8 ไม่มีปี อ่านเมื่อ 2026-11-30",
+          "link": "https://www.lemon8-app.com/@nong.layray/7637348598249751047?region=th",
+          "quote": "ชิ้น59 เอง"
+        },
+        {
+          "shop": "newtrink3ts",
+          "item": "พวงกุญแจดินปั้นแฮนด์เมด 1/1 ชาร์มใหญ่และชาร์มเล็ก ไม่ได้ระบุว่าเป็นบ้าน",
+          "priceWrittenByShop": "big charms 189฿, small charms 69฿",
+          "dateShown": null,
+          "dateNote": "ตัวโพสต์ไม่มีวันที่ปฏิทิน ความเห็นใต้โพสต์ขึ้นป้าย 4/2 อ่านเมื่อ 2026-11-30",
+          "link": "https://www.lemon8-app.com/@newtrink3ts4/7624266560273662482?region=th",
+          "quote": "big charms 189฿ / small charms 69฿"
+        },
+        {
+          "shop": "Mimu DIY",
+          "item": "พวงกุญแจดินปั้นแฮนด์เมด รหัสสินค้า 41517913124 และ 40617912003",
+          "priceWrittenByShop": "ชิ้นละ 89 บาท, สั่ง 6 ชิ้นชิ้นละ 69 บาท, สั่ง 12 ชิ้นชิ้นละ 59 บาท",
+          "dateShown": "พฤศจิกายน 2569",
+          "dateNote": "ข้อความราคาอยู่ในคำอธิบายสินค้าที่หน้า Priceza แสดงในเดือนพฤศจิกายน 2569 ไม่ได้เปิดหน้า Shopee โดยตรง",
+          "link": "https://www.priceza.com/s/%E0%B8%A3%E0%B8%B2%E0%B8%84%E0%B8%B2/%E0%B8%9E%E0%B8%A7%E0%B8%87%E0%B8%81%E0%B8%B8%E0%B8%8D%E0%B9%81%E0%B8%88-%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B8%9B%E0%B8%B1%E0%B9%89%E0%B8%99-%E0%B8%94%E0%B8%B4%E0%B8%99%E0%B8%9B%E0%B8%B1%E0%B9%89%E0%B8%99",
+          "quote": "สินค้าทำมือทุกชิ้น ขายเป็นชิ้น ราคาชิ้นละ 89 บาท"
+        },
+        {
+          "shop": "Mimu DIY",
+          "item": "พวงกุญแจดินปั้นแฮนด์เมด รหัสสินค้า 42117899360 และ 41167904085",
+          "priceWrittenByShop": "ชิ้นละ 79 บาท, สั่ง 6 ชิ้นชิ้นละ 59 บาท, สั่ง 12 ชิ้นชิ้นละ 49 บาท",
+          "dateShown": "พฤศจิกายน 2569",
+          "dateNote": "ข้อความราคาอยู่ในคำอธิบายสินค้าที่หน้า Priceza แสดงในเดือนพฤศจิกายน 2569 ไม่ได้เปิดหน้า Shopee โดยตรง",
+          "link": "https://www.priceza.com/s/%E0%B8%A3%E0%B8%B2%E0%B8%84%E0%B8%B2/%E0%B8%9E%E0%B8%A7%E0%B8%87%E0%B8%81%E0%B8%B8%E0%B8%8D%E0%B9%81%E0%B8%88-%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B8%9B%E0%B8%B1%E0%B9%89%E0%B8%99-%E0%B8%94%E0%B8%B4%E0%B8%99%E0%B8%9B%E0%B8%B1%E0%B9%89%E0%B8%99",
+          "quote": "สินค้าทำมือทุกชิ้น ขายเป็นชิ้น ราคาชิ้นละ 79 บาท"
+        },
+        {
+          "shop": "Kspwoodenbox",
+          "item": "กล่องใส่รูปไม้สน ขนาดรูป 4x6 นิ้ว พร้อมช่อง USB สีไม้ธรรมชาติ ไม่ใช่ตู้บ้านจิ๋ว",
+          "priceWrittenByShop": "฿250.00",
+          "dateShown": null,
+          "dateNote": "หน้าสินค้าไม่มีวันที่ลงประกาศ อ่านเมื่อ 2026-11-30",
+          "link": "https://www.kspwoodenbox.com/product-page/%E0%B8%81%E0%B8%A5-%E0%B8%AD%E0%B8%87%E0%B9%83%E0%B8%AA-%E0%B8%A3-%E0%B8%9B-%E0%B8%AA-%E0%B9%84%E0%B8%A1-%E0%B8%98%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B8%8A%E0%B8%B2%E0%B8%95-photo-box-natural-color",
+          "quote": "฿250.00ราคา"
+        },
+        {
+          "shop": "Kspwoodenbox",
+          "item": "กล่องใส่รูปไม้สน ขนาดรูป 4x6 นิ้ว สีวอลนัทและสีไม้สัก ไม่ใช่ตู้บ้านจิ๋ว",
+          "priceWrittenByShop": "฿330.00",
+          "dateShown": null,
+          "dateNote": "หน้าสินค้าไม่มีวันที่ลงประกาศ อ่านเมื่อ 2026-11-30",
+          "link": "https://www.kspwoodenbox.com/product-page/%E0%B8%81%E0%B8%A5-%E0%B8%AD%E0%B8%87%E0%B9%83%E0%B8%AA-%E0%B8%A3-%E0%B8%9B-photo-box",
+          "quote": "฿330.00ราคา"
+        },
+        {
+          "shop": "LPS DECOR",
+          "item": "บ้านแขวนกุญแจ งานไม้ จ.เชียงใหม่ คนละขนาดกับบ้านจิ๋ว",
+          "priceWrittenByShop": "400.00 บาท",
+          "dateShown": "2012-12-21",
+          "dateNote": "หน้าเขียนว่าโพสเมื่อ 21 ธ.ค. 2012, 10:42 น. เป็นประกาศเก่า",
+          "link": "https://www.nanagarden.com/product/181916",
+          "quote": "ราคา: 400.00 บาท"
+        }
+      ],
+      "notRecorded": [
+        "ฝ่อกี่ Tiny House Shop ตลาดน้อย มีคนเขียนว่าราคาเริ่มหลักสิบ แต่ไม่พบตัวเลขที่ร้านเขียนเอง จึงไม่บันทึกราคา",
+        "ค่าเช่าตู้โฟโต้บูธงานอีเวนต์เป็นคนละสินค้ากับตู้โฟโต้บูทมินิชุด 199 บาท จึงไม่เอามาเป็นราคาเปรียบ"
+      ],
+      "ideas": [
+        "โพสต์บ้านแขวนกุญแจธีมคริสต์มาสของ Thalia ที่อ่านวันนี้ไม่มีตัวเลขราคา ส่วนร้านดินปั้นเขียนตัวเลขไว้ในโพสต์ หน้าสาธารณะจึงเทียบราคาบ้านของ Thalia ไม่ได้",
+        "พวงกุญแจดินปั้นที่ร้านเขียนราคาเองในรอบนี้อยู่ที่ 49, 59, 69, 79 และ 89 บาทต่อชิ้น และมีชิ้น 1/1 ที่เขียนไว้ 189 บาท เป็นพวงกุญแจดินปั้นคนละแบบกับตู้โฟโต้บูทและบ้านแขวนกุญแจ",
+        "ตู้โฟโต้บูทมินิที่ Thalia เขียนเองคือชุด 199 บาท ค่าส่ง 40 บาท และร้านเขียนว่ารูปกับของแต่งจิ๋วต้องทำเอง กล่องไม้ใส่รูป 4x6 ของ Kspwoodenbox เขียนไว้ 250 และ 330 บาท เป็นกล่องไม้คนละชิ้น",
+        "ยังไม่เพิ่มสินค้าในแคตตาล็อก และยังไม่ส่งแบบให้ทีมครีเอทีฟ เพราะรอบนี้ยังไม่มีการสั่ง"
+      ]
+    }
+  ]
+}
